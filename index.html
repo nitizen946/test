@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToDoリスト</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <img src="images/todo.svg" alt="" class="app-icon">
+      <h1>ToDoリスト</h1>
+    </header>
+
+    <form id="todo-form" class="input-row">
+      <label class="visually-hidden" for="todo-input">やること</label>
+      <input id="todo-input" type="text" placeholder="やることを入力" maxlength="100" required>
+      <button type="submit">追加</button>
+    </form>
+
+    <h2>やること一覧</h2>
+    <ul id="todo-list" class="todo-list"></ul>
+    <p id="empty-message" class="empty-message">登録されたToDoはありません。</p>
+
+    <p class="note">※ データは、このブラウザ内に保存されます。</p>
+  </main>
+</body>
+</html>
